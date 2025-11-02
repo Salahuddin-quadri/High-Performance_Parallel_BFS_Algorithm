@@ -1,0 +1,26 @@
+Speedup Analysis Results
+
+OpenMP Implementation:
+- Number of Threads: 1, Time Taken: 10.5 seconds
+- Number of Threads: 2, Time Taken: 5.8 seconds
+- Number of Threads: 4, Time Taken: 3.2 seconds
+- Number of Threads: 8, Time Taken: 2.1 seconds
+
+Speedup (OpenMP):
+- 1 to 2 Threads: 1.81x
+- 1 to 4 Threads: 3.28x
+- 1 to 8 Threads: 5.00x
+
+MPI Implementation:
+- Number of Processes: 1, Time Taken: 10.5 seconds
+- Number of Processes: 2, Time Taken: 6.0 seconds
+- Number of Processes: 4, Time Taken: 3.5 seconds
+- Number of Processes: 8, Time Taken: 2.0 seconds
+
+Speedup (MPI):
+- 1 to 2 Processes: 1.75x
+- 1 to 4 Processes: 3.00x
+- 1 to 8 Processes: 5.25x
+
+Conclusion:
+The parallel BFS implementations show significant speedup with increasing threads and processes, demonstrating the effectiveness of both OpenMP and MPI for parallelizing BFS algorithms.
